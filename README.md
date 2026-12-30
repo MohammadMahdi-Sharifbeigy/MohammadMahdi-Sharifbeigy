@@ -40,7 +40,7 @@ Transformer **mean** model + low-rank latent **covariance** with Gaussian-proces
 - Interpreted with **null-standardized permutation SHAP**
 - Validated on **7 steps of synthetic data**, including a known **Kronecker covariance** that the model recovered
 
-### 2. [KG-GT v2: EEG-to-EMG Decoding](https://github.com/MohammadMahdi-Sharifbeigy/eeg-emg-grasp-decoder/tree/KG-GT-v2)
+### 2. [KG-GT v2: EEG-to-EMG Decoding](https://github.com/MohammadMahdi-Sharifbeigy/eeg-emg-grasp-decoder)
 `EEG` `EMG` `Graph-Transformer` `Null tests` `WAY-EEG-GAL, 12 subjects`
 
 Three separate outputs (**kinematics-only**, **EEG-only**, **fusion**) to ask one question: *what does EEG add beyond kinematics?*
